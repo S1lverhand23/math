@@ -1,0 +1,32 @@
+body {
+  background: #1b1b2b;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+h1 {
+  margin: 15px 0;
+}
+
+.controls {
+  margin-bottom: 15px;
+}
+
+label {
+  margin: 0 10px;
+}
+
+input {
+  width: 70px;
+  padding: 4px;
+  border-radius: 5px;
+  border: none;
+  text-align: center;
+}
+
+canvas {
+  background: #111;
+  border: 2px solid #4cafef;
+  border-radius: 10px;
+}
